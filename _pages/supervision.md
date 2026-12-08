@@ -18,14 +18,6 @@ author_profile: true
   - Title: Advanced surrogate modelling methods for early damage detection in uncertain nonlinear rotors based on antiresonances 
   - Co-supervisors: J-J. Sinou (Ecole Centrale of Lyon)
   - Financial support: ANR JCJC MeMoRa 
-- **Nina Delette (Univ Rennes, IFPEN) - 2023-2026**
-  - Title: Digital twin for wind turbine monitoring
-  - Co-supervisors: L. Mevel (Inria, I4S), JL Pfister (IFPEN), JM Leroy (IFPEN) and R. El Amri (IFPEN)
-  - Financial support: industrial funding support from IFPEN
-- **Hugo Masson (ENPC) - 2023-2026**
-  - Title: Robust topology optimisation for metallic 3D printing
-  - Co-supervisors: M. Peigney (UGE, ENPC)
-  - Financial support: academic scholarship for Université Gustave Eiffel
 - **Carlos Neves (Politecnico di Milano/IPP) - 2023-2026**
   - Title: Robust Multi-Level Ice Detection System for Rotorcraft and Propellers
   - Co-supervisors: P.M. Congedo (Inria, Platon) and A. Guardone (Politecnico di Milano)
@@ -48,9 +40,17 @@ author_profile: true
   - Other supervisors: X. Chapeleau (UGE, I4S), M. Doehler (Inria, I4S), L. Mevel (Inria, I4S)
   - Financial support: MUSIWIND RFI Wise funding
 
-  
 ### PhD Students
 
+- **Nina Delette (Univ Rennes, IFPEN) - 2023-2026**
+  - Title: Digital twin for wind turbine monitoring
+  - Co-supervisors: L. Mevel (Inria, I4S), JL Pfister (IFPEN), JM Leroy (IFPEN) and R. El Amri (IFPEN)
+  - Financial support: industrial funding support from IFPEN
+  - Now: Engineer at CEA Saclay
+- **Hugo Masson (ENPC) - 2023-2026**
+  - Title: Robust topology optimisation for metallic 3D printing
+  - Co-supervisors: M. Peigney (UGE, ENPC)
+  - Financial support: academic scholarship for Université Gustave Eiffel
 - **Omar Kahol (IPP) - 2023-2026**
   - Title: Robust assessment of the model error for ice accretion models through Bayesian-based methods and experimental data
   - Co-supervisors: P.M. Congedo (Inria, Platon) and O. Le Maitre (CNRS, Platon)
@@ -66,6 +66,7 @@ author_profile: true
 
 ### Master Students and Interns 
 
+- 2026 - Z. Essaid-Tribak (M2) - Inria Saclay, Surrogate modelling strategies for flutter prediction, with P.M. Congedo (Inria Saclay) and B. Chouvion (Ecole de l'Air et de l'Espace)
 - 2026/2027 - N. Camorani (M2) - Imperial College London/Inria Saclay, Robust topology optimisation of industrial aircraft blades, with L. Renson (ICL)
 - 2026 - S. A. Silue (M1) - Inria Saclay, Multi-fidelity methods for heterogeneous data, with P.M. Congedo (Inria Saclay)
 - 2025 - V. Moulinier (M2) - Imperial College, Topology optimisation for geometric nonlinear vibrations, with L. Renson (ICL)
