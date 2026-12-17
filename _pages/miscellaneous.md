@@ -6,6 +6,8 @@ author_profile: true
 ---
 
 ## Ongoing projets
+- ANR FlexHALE (2025-2029) - Inria Scientific coordinator, WP3 PI
+- PEPR INSIDE (2025-2029) - Inria Scientific coordinator, WP4 co-PI
 - ANR JCJC MeMoRa (2024-2028) - Scientific leader
 - Associate Team [HYPATIE](https://team.inria.fr/hypatie/) (2024-2027) in collaboration with [L. Renson](https://profiles.imperial.ac.uk/l.renson), Imperial College London
 - [TRACES](https://traces-project.eu/) Doctoral Network (2024-2027)
